@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>90° — Booking DJ Open Format</title>
+<meta name="description" content="90° Experience Booking — DJ open format pour restaurants, bars, hôtels et événements d'entreprise. Genève et région.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root { --bg: #0A0A0A; --text: #E4E2DD; --text-muted: #8A8680; --line: rgba(228,226,221,0.12); --font: 'Chakra Petch', sans-serif; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font); background: var(--bg); color: var(--text); min-height: 100vh; overflow-x: hidden; }
+
+.back-nav { position: fixed; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; z-index: 100; background: linear-gradient(to bottom, rgba(10,10,10,0.9), transparent); }
+.back-link { font-weight: 600; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--text); text-decoration: none; opacity: 0.7; transition: opacity 0.3s; }
+.back-link:hover { opacity: 1; }
+.nav-logo { font-weight: 700; font-size: 16px; letter-spacing: 2px; color: var(--text); text-decoration: none; }
+
+.section { padding: 80px 60px; border-top: 1px solid var(--line); }
+.section:first-of-type { padding-top: 120px; border-top: none; }
+.section-tag { font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 12px; }
+.section-title { font-weight: 700; font-size: clamp(28px, 5vw, 48px); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 24px; }
+.section-body { font-weight: 300; font-size: 15px; line-height: 1.8; color: var(--text-muted); max-width: 700px; }
+
+/* ROSTER */
+.roster-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2px; margin-top: 40px; }
+.roster-card { padding: 32px; border: 1px solid var(--line); transition: border-color 0.3s; }
+.roster-card:hover { border-color: var(--text); }
+.roster-name { font-weight: 700; font-size: 22px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 8px; }
+.roster-base { font-weight: 600; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 12px; }
+.roster-styles { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.roster-style-tag { font-size: 10px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--line); color: var(--text-muted); }
+.roster-desc { font-weight: 300; font-size: 13px; line-height: 1.6; color: var(--text-muted); }
+
+/* TARIFS */
+.tarifs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2px; margin-top: 40px; }
+.tarif-card { padding: 32px; border: 1px solid var(--line); position: relative; }
+.tarif-card:hover { border-color: var(--text-muted); }
+.tarif-label { font-weight: 700; font-size: 18px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+.tarif-price { font-weight: 700; font-size: 28px; letter-spacing: 1px; margin-bottom: 4px; }
+.tarif-price small { font-weight: 300; font-size: 14px; color: var(--text-muted); }
+.tarif-desc { font-weight: 300; font-size: 13px; line-height: 1.6; color: var(--text-muted); margin-top: 8px; }
+
+/* OPTIONS */
+.options-list { margin-top: 40px; }
+.option-row { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.option-row:first-child { border-top: 1px solid var(--line); }
+.option-name { font-weight: 600; font-size: 15px; letter-spacing: 1px; }
+.option-price { font-weight: 700; font-size: 16px; letter-spacing: 1px; }
+.option-note { font-weight: 300; font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+/* INCLUS */
+.inclus-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2px; margin-top: 40px; }
+.inclus-card { padding: 24px; border: 1px solid var(--line); }
+.inclus-num { font-size: 12px; font-weight: 600; letter-spacing: 2px; color: var(--text-muted); margin-bottom: 8px; }
+.inclus-name { font-weight: 700; font-size: 15px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+.inclus-desc { font-weight: 300; font-size: 13px; line-height: 1.5; color: var(--text-muted); }
+
+/* REFS */
+.refs-grid { display: flex; flex-direction: column; margin-top: 40px; }
+.ref-row { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.ref-name { font-weight: 700; font-size: 16px; text-transform: uppercase; letter-spacing: 1px; }
+.ref-detail { font-weight: 300; font-size: 13px; color: var(--text-muted); }
+
+/* CTA */
+.cta-section { padding: 80px 60px; text-align: center; border-top: 1px solid var(--line); }
+.cta-title { font-weight: 700; font-size: clamp(24px, 4vw, 36px); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 16px; }
+.cta-sub { font-weight: 300; font-size: 15px; color: var(--text-muted); margin-bottom: 32px; max-width: 600px; margin-left: auto; margin-right: auto; }
+.cta-link { font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--text); text-decoration: none; border: 1px solid var(--text); padding: 14px 32px; display: inline-block; transition: background 0.3s, color 0.3s; }
+.cta-link:hover { background: var(--text); color: var(--bg); }
+.cta-contact { font-size: 12px; color: var(--text-muted); margin-top: 16px; letter-spacing: 1px; }
+.cta-contact a { color: var(--text-muted); text-decoration: none; border-bottom: 1px solid var(--line); transition: color 0.3s; }
+.cta-contact a:hover { color: var(--text); }
+
+/* FOOTER */
+.page-footer { padding: 32px 60px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); flex-wrap: wrap; gap: 16px; }
+.page-footer span { font-size: 11px; letter-spacing: 1px; color: var(--text-muted); }
+.footer-links { display: flex; gap: 24px; }
+.footer-links a { font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); text-decoration: none; transition: color 0.3s; }
+.footer-links a:hover { color: var(--text); }
+
+@media (max-width: 768px) {
+  body, body *, body a, body button, body input, body textarea, body select { cursor: auto !important; }
+  .back-nav { padding: 16px 20px; }
+  .section { padding: 48px 24px; } .section:first-of-type { padding-top: 100px; }
+  .roster-grid, .tarifs-grid, .inclus-grid { grid-template-columns: 1fr; }
+  .cta-section { padding: 48px 24px; }
+  .ref-row { flex-direction: column; gap: 4px; align-items: flex-start; }
+  .option-row { flex-direction: column; gap: 4px; align-items: flex-start; }
+  .page-footer { padding: 24px; flex-direction: column; text-align: center; }
+}
+
+.easter-egg-flash { position: fixed; inset: 0; background: #fff; z-index: 10000; pointer-events: none; opacity: 0; }
+.easter-egg-flash.active { animation: easterFlash 0.8s ease forwards; }
+@keyframes easterFlash { 0%{opacity:0}5%{opacity:1}10%{opacity:0}14%{opacity:.9}18%{opacity:0}22%{opacity:.7}26%{opacity:0}35%{opacity:.5}40%{opacity:0}50%{opacity:.3}55%{opacity:0}70%{opacity:.15}100%{opacity:0} }
+.easter-egg-text { position: fixed; top: 50%; left: 50%; transform: translate(-50%,-50%); font-family: var(--font); font-weight: 700; font-size: clamp(48px,10vw,120px); color: var(--text); z-index: 10001; pointer-events: none; opacity: 0; text-transform: uppercase; letter-spacing: 8px; }
+.easter-egg-text.active { animation: easterText 1.2s ease forwards; }
+@keyframes easterText { 0%{opacity:0;transform:translate(-50%,-50%) scale(.5) rotate(-90deg)}30%{opacity:1;transform:translate(-50%,-50%) scale(1.1) rotate(0)}60%{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(0)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.5) rotate(0)} }
+</style>
+</head>
+<body>
+
+<div class="easter-egg-flash" id="easterFlash"></div>
+<div class="easter-egg-text" id="easterText">90°</div>
+
+<nav class="back-nav">
+  <a href="experience.html" class="back-link">← Experience</a>
+  <a href="index.html" class="nav-logo">90°</a>
+</nav>
+
+<!-- INTRO -->
+<section class="section">
+  <p class="section-tag">90° Experience Booking</p>
+  <h1 class="section-title">DJ Open Format.</h1>
+  <p class="section-body">Un management dédié, un roster de DJ sélectionnés pour leur fiabilité et leur lecture de public, une seule interface de la demande au débriefing. 90° gère le booking, la coordination et le suivi — vous ne gérez rien.</p>
+</section>
+
+<!-- ROSTER -->
+<section class="section">
+  <p class="section-tag">Le roster</p>
+  <h2 class="section-title">Deux profils. Toute situation couverte.</h2>
+  <div class="roster-grid">
+    <div class="roster-card">
+      <h3 class="roster-name">Ludovic Giraud</h3>
+      <p class="roster-base">Genève · Toulouse</p>
+      <div class="roster-styles">
+        <span class="roster-style-tag">House</span>
+        <span class="roster-style-tag">Lounge</span>
+        <span class="roster-style-tag">Groove</span>
+        <span class="roster-style-tag">Disco</span>
+      </div>
+      <p class="roster-desc">Résident sur plusieurs établissements genevois. Lecture de public fine, adaptabilité complète du lounge feutré au dancefloor.</p>
+    </div>
+    <div class="roster-card">
+      <h3 class="roster-name">Valentin Guillermin</h3>
+      <p class="roster-base">Lyon · Genève</p>
+      <div class="roster-styles">
+        <span class="roster-style-tag">Open format</span>
+        <span class="roster-style-tag">House</span>
+        <span class="roster-style-tag">Disco</span>
+        <span class="roster-style-tag">Commercial</span>
+      </div>
+      <p class="roster-desc">Polyvalent, capable de passer du cocktail corporate à la soirée dansante sans rupture. Expérience en événementiel privé et F&B.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TARIFS -->
+<section class="section">
+  <p class="section-tag">Tarifs indicatifs</p>
+  <h2 class="section-title">Transparence. Devis sur mesure.</h2>
+  <p class="section-body">Chaque prestation est adaptée à votre lieu et à votre événement. Les tarifs ci-dessous sont indicatifs — contactez-nous pour un devis personnalisé.</p>
+  <div class="tarifs-grid">
+    <div class="tarif-card">
+      <h3 class="tarif-label">Apéro musical</h3>
+      <p class="tarif-price">dès 450 CHF <small>/ 3h</small></p>
+      <p class="tarif-desc">Format afterwork, cocktail, brunch. Ambiance lounge à groove progressif.</p>
+    </div>
+    <div class="tarif-card">
+      <h3 class="tarif-label">Soirée</h3>
+      <p class="tarif-price">dès 750 CHF <small>/ 5h</small></p>
+      <p class="tarif-desc">Soirée complète avec montée en énergie. Idéal restaurants, bars, lieux événementiels.</p>
+    </div>
+    <div class="tarif-card">
+      <h3 class="tarif-label">Soirée longue</h3>
+      <p class="tarif-price">dès 1050 CHF <small>/ 7h+</small></p>
+      <p class="tarif-desc">Format étendu pour événements corporate, soirées privées, inaugurations.</p>
+    </div>
+  </div>
+
+  <div class="options-list">
+    <div class="option-row">
+      <div>
+        <span class="option-name">Location platines</span>
+        <p class="option-note">Quand le lieu n'a pas de setup DJ</p>
+      </div>
+      <span class="option-price">+150 CHF</span>
+    </div>
+    <div class="option-row">
+      <div>
+        <span class="option-name">Immobilisation hors plage</span>
+        <p class="option-note">Arrivée anticipée (soundcheck, calage) + repas staff</p>
+      </div>
+      <span class="option-price">+250 CHF</span>
+    </div>
+  </div>
+</section>
+
+<!-- CE QUI EST INCLUS -->
+<section class="section">
+  <p class="section-tag">Ce qui est inclus</p>
+  <h2 class="section-title">Une prestation. Zéro gestion.</h2>
+  <div class="inclus-grid">
+    <div class="inclus-card">
+      <p class="inclus-num">01</p>
+      <h3 class="inclus-name">Devis personnalisé</h3>
+      <p class="inclus-desc">Adapté à votre lieu, votre public et votre budget.</p>
+    </div>
+    <div class="inclus-card">
+      <p class="inclus-num">02</p>
+      <h3 class="inclus-name">Sélection du DJ</h3>
+      <p class="inclus-desc">Le profil le plus adapté à votre événement, briefé en amont.</p>
+    </div>
+    <div class="inclus-card">
+      <p class="inclus-num">03</p>
+      <h3 class="inclus-name">Coordination complète</h3>
+      <p class="inclus-desc">Un seul interlocuteur, de la demande au débriefing post-événement.</p>
+    </div>
+    <div class="inclus-card">
+      <p class="inclus-num">04</p>
+      <h3 class="inclus-name">Accompagnement</h3>
+      <p class="inclus-desc">En cas d'indisponibilité, nous trouvons une solution de remplacement.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RÉFÉRENCES -->
+<section class="section">
+  <p class="section-tag">Ils nous ont fait confiance</p>
+  <h2 class="section-title">Références.</h2>
+  <div class="refs-grid">
+    <div class="ref-row"><span class="ref-name">Kiosque des Bastions</span><span class="ref-detail">Résidence DJ · Genève</span></div>
+    <div class="ref-row"><span class="ref-name">Les Trois Verres</span><span class="ref-detail">Soirées corporate · Genève</span></div>
+    <div class="ref-row"><span class="ref-name">Fresha</span><span class="ref-detail">Résidence DJ · Genève</span></div>
+    <div class="ref-row"><span class="ref-name">Domaine du Crest</span><span class="ref-detail">Événement wine & groove</span></div>
+    <div class="ref-row"><span class="ref-name">Procter & Gamble</span><span class="ref-detail">Soirée d'entreprise · 2026</span></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h2 class="cta-title">Un événement en préparation ?</h2>
+  <p class="cta-sub">Décrivez-nous votre projet. Réponse sous 48h avec une proposition adaptée.</p>
+  <a href="contact.html" class="cta-link">Demander un devis →</a>
+  <p class="cta-contact"><a href="mailto:contact@90degres.net">contact@90degres.net</a> · +33 6 73 15 65 54</p>
+</section>
+
+<footer class="page-footer">
+  <span>© 2026 90° — Genève</span>
+  <nav class="footer-links">
+    <a href="index.html">Accueil</a>
+    <a href="experience.html">Experience</a>
+    <a href="artistes.html">Artistes</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://www.whatsapp.com/channel/0029Vb7ityD2UPB9B03rjI28" target="_blank">WhatsApp</a>
+  </nav>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.style.opacity = '1'; entry.target.style.transform = 'translateY(0)'; }}); }, { threshold: 0.1 });
+document.querySelectorAll('.section').forEach(s => { s.style.opacity = '0'; s.style.transform = 'translateY(20px)'; s.style.transition = 'opacity 0.6s ease, transform 0.6s ease'; observer.observe(s); });
+</script>
+<script src="90.js"></script>
+</body>
+</html>

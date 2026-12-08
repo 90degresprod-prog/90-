@@ -204,146 +204,162 @@ body { font-family: var(--font); background: var(--bg); color: var(--text); min-
   <button class="filter-btn" data-filter="experience">Experience</button>
   <button class="filter-btn" data-filter="video">Vidéos</button>
 </div>
+<div class="filters" id="eventFilters">
+  <button class="filter-btn filter-event active" data-event="all">Tous les événements</button>
+  <button class="filter-btn filter-event" data-event="under-eight">Under Eight</button>
+  <button class="filter-btn filter-event" data-event="ap-vol1">AP Vol.1</button>
+  <button class="filter-btn filter-event" data-event="ap-vol2">AP Vol.2</button>
+  <button class="filter-btn filter-event" data-event="ap-vol3">AP Vol.3</button>
+  <button class="filter-btn filter-event" data-event="ap-vol4">AP Vol.4</button>
+  <button class="filter-btn filter-event" data-event="sikelia-01">Sikelia N°01</button>
+  <button class="filter-btn filter-event" data-event="triptyque">La Triptyque</button>
+  <button class="filter-btn filter-event" data-event="bulles-beats">Bulles & Beats</button>
+</div>
 
 <section class="gallery-grid">
-  <!-- CLUB -->
-  <div class="gallery-item" data-cat="club" onclick="openLightbox(this.querySelector('img').src)">
+  <!-- CLUB — Under Eight -->
+  <div class="gallery-item" data-cat="club" data-event="under-eight" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/club/under_eight_1.jpg" alt="Under Eight" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Under Eight · Halle W</span></div>
   </div>
-  <div class="gallery-item" data-cat="club" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="club" data-event="under-eight" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/club/under_eight_3.jpg" alt="Dancefloor" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Under Eight</span></div>
   </div>
-  <div class="gallery-item" data-cat="club" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="club" data-event="under-eight" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/club/under_eight_4.jpg" alt="DJ set" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Under Eight</span></div>
   </div>
-  <div class="gallery-item" data-cat="club" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="club" data-event="under-eight" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/club/under_eight_5.jpg" alt="Ambiance" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Under Eight</span></div>
   </div>
-  <div class="gallery-item" data-cat="club" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="club" data-event="under-eight" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/club/under_eight_7.jpg" alt="Lumières" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Under Eight</span></div>
   </div>
-  <div class="gallery-item" data-cat="club" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="club" data-event="under-eight" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/club/under_eigfht_8.jpg" alt="Club night" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Under Eight</span></div>
   </div>
-  <div class="gallery-item" data-cat="club" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="club" data-event="under-eight" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/club/under_eight_9.jpg" alt="Soirée" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Under Eight</span></div>
   </div>
-  <div class="gallery-item" data-cat="club" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="club" data-event="under-eight" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/club/underr_eight_10.jpg" alt="Techno" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Under Eight</span></div>
   </div>
-  <div class="gallery-item" data-cat="club" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="club" data-event="under-eight" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/club/under_eight_14.jpg" alt="Scénographie" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Under Eight</span></div>
   </div>
-  <div class="gallery-item" data-cat="club" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="club" data-event="under-eight" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/club/undr_eight_6.jpg" alt="Night" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Under Eight</span></div>
   </div>
 
-  <!-- SUNSET -->
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <!-- SUNSET — AP Vol.1 -->
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol1" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol1.jpg" alt="Apéro Panoramique" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.1</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol1" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol1_2.jpg" alt="Salève" loading="lazy">
-    <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique</span></div>
+    <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.1</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol1" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol1_3.jpg" alt="DJ set sunset" loading="lazy">
-    <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique</span></div>
+    <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.1</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol1" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol1_6.jpg" alt="Ambiance" loading="lazy">
-    <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique</span></div>
+    <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.1</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol1" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol1_8.jpg" alt="Vue panoramique" loading="lazy">
-    <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique</span></div>
+    <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.1</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol1" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol1_10.jpg" alt="Apéro" loading="lazy">
-    <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique</span></div>
+    <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.1</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <!-- SUNSET — AP Vol.2 -->
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol2" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol2_1.jpg" alt="Vol.2" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.2</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol2" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol2_2.jpg" alt="Vol.2 ambiance" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.2</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <!-- SUNSET — AP Vol.3 -->
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol3" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol3_1.jpg" alt="Vol.3 DJ set" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.3</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol3" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol3_2.jpg" alt="Vol.3 coucher de soleil" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.3</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol3" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol3_3.jpg" alt="Vol.3 ambiance" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.3</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <!-- SUNSET — AP Vol.4 -->
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol4" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol4_4.jpg" alt="Vol.4 Bunda aux platines" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.4</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol4" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol4_1.jpg" alt="Vol.4 ambiance terrasse" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.4</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol4" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol4_5.jpg" alt="Vol.4 b2b lumières de Genève" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.4</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol4" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol4_9.jpg" alt="Vol.4 L'Observatoire" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.4</span></div>
   </div>
-  <div class="gallery-item" data-cat="sunset" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="sunset" data-event="ap-vol4" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/sunset/apvol4_11.jpg" alt="Vol.4 terrasse pleine" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Panoramique Vol.4</span></div>
   </div>
 
-  <!-- EXPERIENCE -->
-  <div class="gallery-item" data-cat="experience" onclick="openLightbox(this.querySelector('img').src)">
+  <!-- EXPERIENCE — Sikelia N°01 -->
+  <div class="gallery-item" data-cat="experience" data-event="sikelia-01" onclick="openLightbox(this.querySelector('img').src)">
     <img src="gallery/experience/sikelia01_1.jpg" alt="La vitrine de Sikelia" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Mediterraneo · Sikelia</span></div>
   </div>
-  <div class="gallery-item" data-cat="experience" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="experience" data-event="sikelia-01" onclick="openLightbox(this.querySelector('img').src)">
     <img src="gallery/experience/sikelia01_3.jpg" alt="Le bar plein" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Mediterraneo N°01</span></div>
   </div>
-  <div class="gallery-item" data-cat="experience" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="experience" data-event="sikelia-01" onclick="openLightbox(this.querySelector('img').src)">
     <img src="gallery/experience/sikelia01_4.jpg" alt="DJ set" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Mediterraneo N°01</span></div>
   </div>
-  <div class="gallery-item" data-cat="experience" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="experience" data-event="sikelia-01" onclick="openLightbox(this.querySelector('img').src)">
     <img src="gallery/experience/sikelia01_6.jpg" alt="Le cube 90°" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Apéro Mediterraneo N°01</span></div>
   </div>
-  <div class="gallery-item" data-cat="experience" onclick="openLightbox(this.querySelector('img').src)">
+  <!-- EXPERIENCE — La Triptyque -->
+  <div class="gallery-item" data-cat="experience" data-event="triptyque" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/experience/cocktails.jpg" alt="Cocktails" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">La Triptyque · Bastions</span></div>
   </div>
-  <div class="gallery-item" data-cat="experience" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="experience" data-event="triptyque" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/experience/cocktails_affiche.jpg" alt="Affiche" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">La Triptyque</span></div>
   </div>
-  <div class="gallery-item" data-cat="experience" onclick="openLightbox(this.querySelector('img').src)">
+  <!-- EXPERIENCE — Bulles & Beats -->
+  <div class="gallery-item" data-cat="experience" data-event="bulles-beats" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/experience/wine4.jpg" alt="Wine & Groove" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Bulles & Beats · Domaine du Crest</span></div>
   </div>
-  <div class="gallery-item" data-cat="experience" onclick="openLightbox(this.querySelector('img').src)">
+  <div class="gallery-item" data-cat="experience" data-event="bulles-beats" onclick="openLightbox(this.querySelector('img').src)">
     <img src="https://90degres.net/gallery/experience/wine6.jpg" alt="Dégustation" loading="lazy">
     <div class="gallery-item-overlay"><span class="gallery-item-label">Bulles & Beats</span></div>
   </div>
@@ -409,7 +425,42 @@ function openYouTube(videoId) {
   document.addEventListener('keydown', closeHandler);
 }
 
-// Easter egg
+// ═══ CATEGORY FILTERS ═══
+const catBtns = document.querySelectorAll('.filter-btn:not(.filter-event)');
+const evtBtns = document.querySelectorAll('.filter-event');
+const allItems = document.querySelectorAll('.gallery-item');
+let activeCat = 'all';
+let activeEvent = 'all';
+
+function applyFilters() {
+  allItems.forEach(item => {
+    const catMatch = activeCat === 'all' || item.dataset.cat === activeCat;
+    const evtMatch = activeEvent === 'all' || item.dataset.event === activeEvent;
+    if (catMatch && evtMatch) {
+      item.classList.remove('hidden');
+    } else {
+      item.classList.add('hidden');
+    }
+  });
+}
+
+catBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    catBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    activeCat = btn.dataset.filter;
+    applyFilters();
+  });
+});
+
+evtBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    evtBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    activeEvent = btn.dataset.event;
+    applyFilters();
+  });
+});
 
 </script>
 <script src="90.js"></script>
