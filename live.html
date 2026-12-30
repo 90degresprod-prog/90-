@@ -7,16 +7,13 @@
 <meta name="description" content="La soirée en direct : qui joue, le line-up, le lieu, le canal 90°, et ton @ pour être tagué·e sur les photos.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0A0A0A">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* Layout : affiche plein écran (sphère filaire, mentions aux quatre coins, créneau choisi + frise des horaires),
    puis la page en défilement, épurée : traits fins, petites capitales, beaucoup de noir.
    Couleurs de l'Apéro Mediterraneo N°02 : nuit, crème, ambre. Un seul thème assumé (sombre). */
 :root {
   --night: #0A0A0A; --cream: #F3E7D4; --soft: #9C8270; --amber: #F0A456; --hair: rgba(243,231,212,.14); --hair2: rgba(243,231,212,.28);
-  --font: 'Chakra Petch', 'Arial Narrow', system-ui, sans-serif;
+  --font: 'DM Sans', system-ui, sans-serif;
   color-scheme: dark;
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -126,6 +123,11 @@ h2 { font-size: clamp(30px, 9vw, 46px); font-weight: 500; letter-spacing: -.01em
 @media (prefers-reduced-motion: reduce) { .pass, .pick-body.swap, .cue i { animation: none; } html { scroll-behavior: auto; } }
 </style>
 
+<link rel="stylesheet" href="polices.css">
+<style>
+.pick .n, .pass .num { font-family: "Compas 90", sans-serif; font-weight: 400; }
+h2, .row .who b { font-family: "Compas 90", sans-serif; font-weight: 400; letter-spacing: 0; }
+</style>
 </head>
 <body>
 <!--
@@ -285,7 +287,7 @@ var SOIREE = {
       ctx.globalAlpha = front ? (n >= s.f && !isSel ? .4 : 1) : .2;
       if (isSel) { ctx.beginPath(); ctx.arc(p[0], p[1], 11, 0, Math.PI * 2); ctx.strokeStyle = col; ctx.lineWidth = 1.2; ctx.stroke(); }
       ctx.beginPath(); ctx.arc(p[0], p[1], isSel ? 5 : 3.6, 0, Math.PI * 2); ctx.fillStyle = col; ctx.fill();
-      if (front) { ctx.font = (isSel ? '600 11px' : '500 9px') + ' Chakra Petch, sans-serif'; ctx.textAlign = p[0] > SZ / 2 ? 'left' : 'right'; ctx.fillText(hh(s.c.debut), p[0] + (p[0] > SZ / 2 ? 15 : -15), p[1] + 4); }
+      if (front) { ctx.font = (isSel ? '600 11px' : '500 9px') + ' DM Sans, sans-serif'; ctx.textAlign = p[0] > SZ / 2 ? 'left' : 'right'; ctx.fillText(hh(s.c.debut), p[0] + (p[0] > SZ / 2 ? 15 : -15), p[1] + 4); }
       ctx.globalAlpha = 1;
       hits.push({ i: i, x: p[0], y: p[1], z: p[2] });
     });

@@ -1,0 +1,8 @@
+/* Polices 90° : Compas 90 (noms et titres), DM Sans (tout le reste) */
+@font-face{font-family:"Compas 90";src:url(fonts/Compas90.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/DMSans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+h1,.page-title,.hero-title,.shop-title,.nav-row-text,.countdown-timer,.artist-name,.artist-detail-name,.product-name,.soon-title,.upcoming-name,.now-name,.lineup-artist,.stat-num,.model-letter,.easter-egg-text,
+.section-title,.cta-title,.b2b-title,.page-edition,.sub-row,.event-name,.lieu-name,.ref-name,.option-name,.format-name,.service-name,.model-name,.value-name,.inclus-name,.roster-name,.tarif-label,.lieu-card-name,.prog-name{font-family:"Compas 90",sans-serif;font-weight:400;letter-spacing:0}
+/* corrige le menu de pied de page qui depassait sur telephone */
+@media (max-width:768px){.footer-links{flex-wrap:wrap;justify-content:center}}
+.countdown-timer small,.countdown-timer .countdown-sep,.countdown-msg{font-family:"DM Sans",sans-serif}
